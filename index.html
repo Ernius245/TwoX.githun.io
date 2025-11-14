@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TwoX – Importinės Mašinos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0a0a0a;
+            color: #fff;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff0040, #7a00ff);
+            padding: 30px;
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            box-shadow: 0 0 20px #ff0040;
+        }
+
+        .subtitle {
+            text-align: center;
+            margin-top: -20px;
+            color: #ccc;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        .car-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .car {
+            background: #151515;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #222;
+        }
+
+        .car:hover {
+            transform: scale(1.05);
+            box-shadow: 0
